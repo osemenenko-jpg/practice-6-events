@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Notification System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Notification System (Practice 6)</h1>
+
+<div class="controls">
+
+<button onclick="showNotification('success')">Success</button>
+
+<button onclick="showNotification('error')">Error</button>
+
+<button onclick="showNotification('warning')">Warning</button>
+
+<button onclick="showNotification('info')">Info</button>
+
+<button onclick="createMany()">Create 10 notifications</button>
+
+<button onclick="clearAll()">Clear all</button>
+
+</div>
+
+<div id="notifications"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
